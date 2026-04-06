@@ -1,6 +1,6 @@
 # 🐾 Pet Clinic Management System (Demo)
 
-> ⚠️ **Note for Reviewers & Recruiters:** > This repository contains a **backend-only demo** of the API built for the Pet Clinic Management System. The complete, production-ready source code (including the full Laravel backend and React MUI frontend) is maintained in private repositories. I am more than happy to showcase the complete codebase, discuss the architecture, and provide a live walkthrough upon request during interviews.
+> ⚠️ **Note for Reviewers & Recruiters:** > This repository contains a **backend-only demo** of the API built for the Pet Clinic Management System(check screenshots folder for example). The complete, production-ready source code (including the full Laravel backend and React MUI frontend) is maintained in private repositories. I am more than happy to showcase the complete codebase, discuss the architecture, and provide a live walkthrough upon request during interviews.
 
 ## 🚀 Overview  
 This is a full-stack pet clinic management system built to help pet parents find suitable clinics for their pets based on available doctors and facilities. The application aims to reduce delays in treatment by enabling quick discovery of the right clinic, especially in urgent situations.
